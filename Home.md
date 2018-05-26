@@ -1,4 +1,5 @@
 Welcome to the KeyMapPlus wiki!
+This requires a PS2 keyboard and an Arduino Leonardo, micro or pro micro 
 
 * 5V -> Arduino 5V out
 * Ground -> Arduino GND
